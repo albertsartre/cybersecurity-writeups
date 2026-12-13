@@ -1,0 +1,5 @@
+notes-privees/
+*passwords*
+*.key
+*.pem
+id_*
